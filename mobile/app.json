@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Hiking Buddy",
+    "slug": "hiking-buddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a5c38"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.hikingbuddy",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Hiking Buddy uses your location to show nearby hikes.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Hiking Buddy uses your location to show nearby hikes.",
+        "NSCameraUsageDescription": "Hiking Buddy needs camera access to upload your profile photo.",
+        "NSPhotoLibraryUsageDescription": "Hiking Buddy needs photo library access to upload photos."
+      }
+    },
+    "android": {
+      "package": "app.hikingbuddy",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a5c38"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-location",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#1a5c38"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Hiking Buddy to access your photos."
+        }
+      ]
+    ],
+    "scheme": "hikingbuddy",
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}
