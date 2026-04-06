@@ -1,0 +1,10 @@
+process.env.NODE_ENV = 'test';
+process.env.MONGODB_URI = 'mongodb://localhost:27017/shike-test';
+process.env.REDIS_URL = 'redis://localhost:6379';
+process.env.JWT_ACCESS_TOKEN_EXPIRY = '15m';
+process.env.JWT_REFRESH_TOKEN_EXPIRY = '30d';
+process.env.JWT_EMAIL_VERIFY_EXPIRY = '24h';
+process.env.JWT_PASSWORD_RESET_EXPIRY = '1h';
+process.env.EMAIL_FROM = 'test@hikingbuddy.app';
+process.env.CLIENT_URL = 'http://localhost:8081';
+process.env.CORS_ORIGINS = 'http://localhost:8081';
